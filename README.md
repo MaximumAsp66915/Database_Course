@@ -20,8 +20,10 @@ and semantic model design.
 
 | Phase | Topic | Status |
 | --- | --- | --- |
-| I | Data requirements analysis and semantic model design | In progress |
-| II – IV | See the project roadmap | Not started |
+| I | Data requirements analysis and semantic model design | Done |
+| II | Relational schema design | Done |
+| III | SQL queries, views, function, procedure and trigger | In progress |
+| IV | See the project roadmap | Not started |
 
 ### Repository layout
 
@@ -33,6 +35,12 @@ project/
     ├── ER-EER-diagrams.pdf      ER/EER diagrams (readable output)
     ├── Phase1-Report.pdf        Short report: components, rules, decisions, sample situations
     └── drawio/                  Editable diagrams (draw.io): one file per diagram plus a combined file
+└── Phase 2/                     Phase II deliverables
+    ├── preprovided/             Phase II specification (handed out)
+    ├── schema.sql               PostgreSQL schema (24 tables)
+    ├── relational-schema.pdf    Relational schema diagrams
+    ├── Phase2-Report.pdf        Short report
+    └── drawio/                  Editable diagrams (draw.io)
 ```
 
 New deliverables for each phase should be added under `project/`, for
