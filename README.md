@@ -22,25 +22,30 @@ and semantic model design.
 | --- | --- | --- |
 | I | Data requirements analysis and semantic model design | Done |
 | II | Relational schema design | Done |
-| III | SQL queries, views, function, procedure and trigger | In progress |
+| III | SQL queries, views, function, procedure and trigger | Done |
 | IV | See the project roadmap | Not started |
 
 ### Repository layout
 
 ```
 project/
-└── Phase 1/                     Phase I deliverables
-    ├── preprovided/
-    │   └── DB-Project-Phase-I.pdf   Phase I specification (handed out)
-    ├── ER-EER-diagrams.pdf      ER/EER diagrams (readable output)
-    ├── Phase1-Report.pdf        Short report: components, rules, decisions, sample situations
-    └── drawio/                  Editable diagrams (draw.io): one file per diagram plus a combined file
-└── Phase 2/                     Phase II deliverables
-    ├── preprovided/             Phase II specification (handed out)
-    ├── schema.sql               PostgreSQL schema (24 tables)
-    ├── relational-schema.pdf    Relational schema diagrams
-    ├── Phase2-Report.pdf        Short report
-    └── drawio/                  Editable diagrams (draw.io)
+├── Phase 1/                     Phase I deliverables
+│   ├── preprovided/             Phase I specification
+│   ├── ER-EER-diagrams.pdf      ER/EER diagrams
+│   ├── Phase1-Report.pdf        Short report
+│   └── drawio/                  Editable diagrams (draw.io)
+├── Phase 2/                     Phase II deliverables
+│   ├── preprovided/             Phase II specification
+│   ├── schema.sql               PostgreSQL schema (24 tables)
+│   ├── relational-schema.pdf    Relational schema diagrams
+│   ├── Phase2-Report.pdf        Short report
+│   └── drawio/                  Editable diagrams (draw.io)
+└── Phase 3/                     Phase III deliverables
+    ├── preprovided/             Phase III specification, starter schema and sample data
+    ├── queries.sql              Five PostgreSQL queries
+    ├── objects.sql              Views, functions, procedure and trigger
+    ├── tests.sql                Procedure and trigger tests
+    └── report.pdf               Short report
 ```
 
 New deliverables for each phase should be added under `project/`, for
@@ -61,7 +66,7 @@ git switch homeworks
 
 ## Conventions
 
-- Only **final deliverables** are committed: PDFs and screenshots/images.
+- The project branch tracks **final deliverables** and course-provided materials.
   LaTeX sources and build files (`*.tex`, `*.aux`, `*.log`, …) are ignored.
 - The `homeworks` branch is independent of `project` and shares no history with it.
 - Releases are disabled for this repository.
