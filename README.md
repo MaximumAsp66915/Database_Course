@@ -20,6 +20,7 @@ part of the repository.
 | [HW3](HW3) | Logical design: converting ER/EER diagrams to tables (keys, foreign keys, IS-A, weak entities, aggregation, recursive and ternary relationships), surrogate keys, fan and chasm traps | `DB-HW3-Q6.pdf` (graded question 6), `DB-HW3-other-questions.pdf` (remaining questions) |
 | [HW4](HW4) | SQL: aggregates and NULL, subqueries, joins, views and E/C mapping, indexes, recursive queries, transactions and isolation levels, fan and chasm traps | `DB-HW4-Q2-9-10.pdf` (graded questions 2, 9 and 10), `DB-HW4-other-questions.pdf` (remaining questions) |
 | [HW5](HW5) | Integrity: keys and superkeys, domains, flat relations, `CHECK`, assertions, referential actions, triggers | `DB-HW5-Q2.pdf` (graded question 2), `DB-HW5-other-questions.pdf` (remaining questions) |
+| [HW6](HW6) | Relational algebra and tuple relational calculus, functional dependencies, Armstrong's axioms, extraneous attributes, normalization (2NF, 3NF, BCNF) | `DB-HW6-Q3-4-9.pdf` (graded questions 3, 4 and 9), `DB-HW6-other-questions.pdf` (remaining questions) |
 
 The original assignment sheets are kept next to each solution in the
 `preprovided/` folders.
@@ -48,6 +49,10 @@ HW5/
 ├── DB-HW5-Q2.pdf
 ├── DB-HW5-other-questions.pdf
 └── preprovided/db-hw5-4051.pdf
+HW6/
+├── DB-HW6-Q3-4-9.pdf
+├── DB-HW6-other-questions.pdf
+└── preprovided/db-hw6-4051.pdf
 ```
 
 ## Notice
